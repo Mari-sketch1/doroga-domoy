@@ -30,8 +30,48 @@
   background: #090c10;
 }
 
+.concert-reasons {
+  padding: clamp(2.8rem, 6.5vw, 6.5rem) clamp(1.25rem, 6vw, 7rem);
+  background: #e2edf4;
+  color: #162d3d;
+}
+
+.concert-reasons--warm {
+  background: #f0dfcf;
+  color: #472b25;
+}
+
+.concert-reasons-inner {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: clamp(1.4rem, 7vw, 7rem);
+  align-items: start;
+  max-width: 79rem;
+  margin-inline: auto;
+}
+
+.concert-reasons h2 {
+  max-width: 12ch;
+  font-size: clamp(2.15rem, 4vw, 4.1rem);
+  font-weight: 400;
+  line-height: 1.07;
+}
+
+.concert-reasons-text {
+  max-width: 38rem;
+  font: 400 clamp(1rem, 1.35vw, 1.25rem) / 1.65 Manrope, system-ui, sans-serif;
+}
+
+.concert-reasons-text p + p { margin-top: .9em; }
+
+@media (max-width: 760px) {
+  .concert-reasons-inner { grid-template-columns: minmax(0, 1fr); }
+  .concert-reasons h2 { max-width: 16ch; }
+}
+
 .ticket-rates {
   margin-top: 1.45rem;
+  scroll-margin-top: 1.25rem;
   font-family: Manrope, system-ui, sans-serif;
 }
 

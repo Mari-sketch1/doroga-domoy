@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="concert.css">
   <link rel="stylesheet" href="programme.css?v=20">
   <script src="script.js?v=13" defer></script>
-  <link rel="stylesheet" href="concert-details.css">
+  <link rel="stylesheet" href="concert-details.css?v=22">
 </head>
 <body>
   <main>
@@ -22,7 +22,7 @@
           <span aria-hidden="true">/</span>
           <a href="#artists">Артисты</a>
           <span aria-hidden="true">/</span>
-          <a href="https://w.rupor.events/tickets/a6a5d723a235139db8927900bcf51e54">Билеты</a>
+          <a href="#ticket-prices">Билеты</a>
         </nav>
         <div class="hero-title">
           <h1 id="concert-title"><span>Дорога</span> <span>домой</span></h1>
@@ -37,7 +37,7 @@
           <span class="light-rule" aria-hidden="true"></span>
           <p class="hero-date"><time datetime="2027-02-19">19 февраля</time> <span aria-hidden="true">·</span> <time datetime="19:00">19:00</time></p>
           <p class="hero-venue">Екатеринбург, ул. Добролюбова, 16/2, 2-й&nbsp;этаж</p>
-          <a class="ticket-button" href="https://w.rupor.events/tickets/a6a5d723a235139db8927900bcf51e54">Купить билет</a>
+          <a class="ticket-button" href="#ticket-prices">Купить билет</a>
         </div>
       </div>
     </section>
@@ -58,7 +58,7 @@
       <div class="journey-content">
         <div class="journey-intro">
           <h2 id="journey-title">История <em>одного пути</em></h2>
-          <p>Музыкальная история о человеке, который ищет смысл жизни и своё место в мире. На этом пути он переживает сомнения, одиночество, надежду и любовь, постепенно открывая для себя связь с Богом и находя ответы на главные вопросы.</p>
+          <p>Музыкальная история о человеке, который ищет смысл жизни и своё место в мире. На этом пути он переживает сомнения, одиночество, надежду и любовь, постепенно открывая для себя связь со своим подлинным «я» и находя ответы на главные вопросы.</p>
         </div>
         <div class="journey-art" aria-hidden="true"></div>
         <div class="journey-stages">
@@ -74,7 +74,7 @@
             </li>
             <li>
               <h3>Обретение</h3>
-              <p>Постепенное раскрытие внутреннего света и встреча с&nbsp;Богом.</p>
+              <p>Постепенное раскрытие внутреннего света и встреча с собой.</p>
             </li>
           </ol>
         </div>
@@ -164,6 +164,18 @@
       </div>
     </section>
 
+    <section class="concert-reasons concert-reasons--warm" aria-labelledby="concert-reasons-title">
+      <div class="concert-reasons-inner">
+        <h2 id="concert-reasons-title">Зачем мне идти на концерт?</h2>
+        <div class="concert-reasons-text">
+          <p>Если в душе чувство тоски по чему-то светлому, чистому и родному, на нашем концерте вы сможете утолить эту жажду музыкой и стихами.</p>
+          <p>Соприкоснетесь с невероятной энергетикой медитирующих монахов.</p>
+          <p>Наш концерт — портал в другую реальность. Дорога к себе, дорога домой.</p>
+          <p>Ждём вас ❤️</p>
+        </div>
+      </div>
+    </section>
+
     <section class="concert-invitation" id="tickets" aria-labelledby="invitation-title" tabindex="-1">
       <div class="invitation-content">
         <div class="invitation-intro">
@@ -186,7 +198,7 @@
               </div>
             </div>
           </div>
-          <section class="ticket-rates" aria-labelledby="ticket-rates-title">
+          <section class="ticket-rates" id="ticket-prices" aria-labelledby="ticket-rates-title" tabindex="-1">
             <h3 id="ticket-rates-title">Билеты</h3>
             <div class="ticket-period">
               <h4>До 10 января</h4>
