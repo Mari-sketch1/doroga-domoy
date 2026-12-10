@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10273a">
+  <meta name="robots" content="noindex, follow">
+  <meta name="description" content="«Дорога домой» — концерт-медитация. Поэзия, живая классика и духовные песни. 19 февраля 2027 года в 19:00, Екатеринбург.">
+  <title>Дорога домой — концерт в Екатеринбурге</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="winter.css?v=14">
+  <script src="winter.js?v=4" defer></script>
+  <script src="snow.js" defer></script>
+  <link rel="stylesheet" href="../concert-details.css">
+</head>
+<body>
+  <main id="start">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="media/blue-stage.webp" width="1672" height="941" alt="" fetchpriority="high">
+      <canvas class="snow" aria-hidden="true"></canvas>
+      <header class="hero-nav shell">
+        <nav aria-label="Навигация по странице">
+          <a href="#about">О концерте</a>
+          <a href="#venue">Место</a>
+          <a href="#artists">Артисты</a>
+          <a href="https://w.rupor.events/tickets/a6a5d723a235139db8927900bcf51e54">Билеты</a>
+        </nav>
+      </header>
+      <div class="hero-content shell">
+        <h1 id="hero-title">Дорога домой</h1>
+        <p class="hero-subtitle">Концерт-медитация</p>
+        <p class="hero-tagline">Когда с каждым звуком становишься ближе к себе</p>
+        <p class="hero-date"><time datetime="2027-02-19">19 февраля</time> <span aria-hidden="true">·</span> <time datetime="19:00">19:00</time></p>
+        <p class="hero-venue">Екатеринбург, ул. Добролюбова, 16/2, 2-й&nbsp;этаж</p>
+        <a class="button button-light" href="https://w.rupor.events/tickets/a6a5d723a235139db8927900bcf51e54">Билеты</a>
+      </div>
+      <button class="snow-toggle" type="button" aria-pressed="false" aria-label="Пауза снегопада" hidden>
+        <span class="snow-toggle-icon" aria-hidden="true"></span>
+      </button>
+    </section>
+
+    <section class="about shell" id="about" aria-labelledby="about-title">
+      <div>
+        <p class="label">О концерте</p>
+        <h2 id="about-title">Как известно, музыка говорит больше, чем слова</h2>
+      </div>
+      <div class="about-text">
+        <p>В этот вечер прозвучат стихи, живая классика в исполнении профессиональных музыкантов и духовные песни. Их исполнят монахи — учителя йоги и медитации.</p>
+        <p>Музыкальная история о человеке, который ищет смысл жизни и своё место в мире. На этом пути он переживает сомнения, одиночество, надежду и любовь, постепенно открывая для себя связь с Богом и находя ответы на главные вопросы.</p>
+      </div>
+    </section>
+
+    <section class="concert-preview" aria-labelledby="concert-preview-title">
+      <div class="concert-preview-inner">
+        <h2 id="concert-preview-title">Фрагмент концерта</h2>
+        <video controls playsinline preload="none" width="1280" height="720" poster="../assets/concert-excerpt-poster.webp" aria-label="Фрагмент концерта «Дорога домой»">
+          <source src="../assets/concert-excerpt.mp4" type="video/mp4">
+          <a href="../assets/concert-excerpt.mp4">Открыть видео</a>
+        </video>
+      </div>
+    </section>
+
+    <section class="venue" id="venue" aria-labelledby="venue-title">
+      <div class="venue-content shell">
+        <div class="venue-copy">
+          <h2 id="venue-title">Место проведения</h2>
+          <address>Екатеринбург, ул. Добролюбова, 16/2<br>2-й этаж</address>
+          <p class="directions">На втором этаже следуйте указателям.</p>
+          <div class="venue-links">
+            <a class="text-link" href="https://yandex.com/maps/org/avtograf_loft/204972941918/">Посмотреть на карте</a>
+            <a class="text-link" href="https://autographcafe.ru/loftarenda">Сайт площадки</a>
+          </div>
+        </div>
+        <img class="venue-photo" src="media/speech-room.webp" width="1320" height="743" alt="Сцена и зрительские кресла в концертном зале" loading="lazy">
+      </div>
+    </section>
+
+    <section class="artists shell" id="artists" aria-labelledby="artists-title">
+      <h2 id="artists-title">Артисты</h2>
+      <div class="artist-grid">
+        <article>
+          <img src="../assets/didi-ananda.webp" width="830" height="1000" alt="Диди Ананда Лилаприя" loading="lazy">
+          <h3>Диди Ананда Лилаприя</h3>
+          <p>Учитель медитации и йоги</p>
+          <button type="button" class="artist-bio-button" data-dialog="bio-didi" aria-label="Об участнице Диди Ананде Лилаприи" aria-haspopup="dialog">Об участнице</button>
+        </article>
+        <article>
+          <img class="artist-photo-dada" src="../assets/dada-abhi.webp?v=15" width="900" height="1350" alt="Дада Абхидхьянананда улыбается" loading="lazy">
+          <h3>Дада Абхидхьянананда</h3>
+          <p>Учитель медитации и йоги</p>
+          <button type="button" class="artist-bio-button" data-dialog="bio-dada" aria-label="Об участнике Даде Абхидхьянананде" aria-haspopup="dialog">Об участнике</button>
+        </article>
+        <article>
+          <img class="artist-photo-sax" src="../assets/alexey-zakharov.webp" width="452" height="365" alt="Алексей Захаров с саксофоном" loading="lazy">
+          <h3>Алексей Захаров</h3>
+          <p>Концертирующий саксофонист, лауреат международных конкурсов</p>
+          <button type="button" class="artist-bio-button" data-dialog="bio-alexey" aria-label="Об участнике Алексее Захарове" aria-haspopup="dialog">Об участнике</button>
+        </article>
+        <article>
+          <img class="artist-photo-gabdulhakova" src="../assets/elvira-gabdulhakova.webp?v=18" width="1536" height="1024" alt="Эльвира Габдулхакова играет на скрипке" loading="lazy">
+          <h3>Эльвира Габдулхакова</h3>
+          <p>Музыкант, певица</p>
+          <button type="button" class="artist-bio-button" data-dialog="bio-gabdulhakova" aria-label="Об участнице Эльвире Габдулхаковой" aria-haspopup="dialog">Об участнице</button>
+        </article>
+        <article>
+          <img class="artist-photo-olga" src="media/olga-zakharova.webp" width="1120" height="747" alt="Ольга Захарова у рояля" loading="lazy">
+          <h3>Ольга Захарова</h3>
+          <p>Фортепиано</p>
+          <button type="button" class="artist-bio-button" data-dialog="bio-olga" aria-label="Об участнице: Ольга Захарова" aria-haspopup="dialog">Об участнице</button>
+        </article>
+        <article>
+          <img class="artist-photo-elvina" src="../assets/elvina-barkhitdinova.webp" width="1280" height="854" alt="Эльвина Бархитдинова поёт на сцене" loading="lazy" decoding="async">
+          <h3>Эльвина Бархитдинова</h3>
+          <p>Академический вокал, джаз, этно и рок</p>
+          <p class="artist-note">Участница 13-го сезона шоу «Голос»</p>
+          <button type="button" class="artist-bio-button" data-dialog="bio-elvina" aria-label="Об участнице: Эльвина Бархитдинова" aria-haspopup="dialog">Об участнице</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="invitation" id="tickets" aria-labelledby="invitation-title">
+      <div class="invitation-content shell">
+        <h2 id="invitation-title">То, что ты ищешь, <span>тоже ищет тебя</span></h2>
+        <div class="booking">
+          <div class="paper-ticket">
+            <div>
+              <p class="label">Дорога домой</p>
+              <p class="paper-date"><time datetime="2027-02-19">19 февраля</time> <span aria-hidden="true">·</span> <time datetime="19:00">19:00</time></p>
+              <p class="paper-venue">Екатеринбург, ул. Добролюбова, 16/2, 2-й&nbsp;этаж</p>
+            </div>
+          </div>
+          <section class="ticket-rates" aria-labelledby="ticket-rates-title">
+            <h3 id="ticket-rates-title">Билеты</h3>
+            <div class="ticket-period">
+              <h4>До 10 января</h4>
+              <dl>
+                <div><dt>На одного</dt><dd>1300&nbsp;₽</dd></div>
+                <div><dt>На двоих</dt><dd>2200&nbsp;₽</dd></div>
+                <div><dt>На троих</dt><dd>3300&nbsp;₽</dd></div>
+              </dl>
+            </div>
+            <div class="ticket-period">
+              <h4>С 10 по 31 января</h4>
+              <dl>
+                <div><dt>На одного</dt><dd>1500&nbsp;₽</dd></div>
+                <div><dt>На двоих</dt><dd>2500&nbsp;₽</dd></div>
+                <div><dt>На троих</dt><dd>3750&nbsp;₽</dd></div>
+              </dl>
+            </div>
+            <div class="ticket-period">
+              <h4>С 1 февраля</h4>
+              <dl>
+                <div><dt>На одного</dt><dd>1800&nbsp;₽</dd></div>
+              </dl>
+            </div>
+          </section>
+          <a class="ticket-announcement" href="https://rupor.events/event/2027-02-19-doroga-domoi-koncert-meditaciia">Анонс на Рупоре</a>
+          <div class="booking-actions">
+            <a class="button button-light" href="https://w.rupor.events/tickets/a6a5d723a235139db8927900bcf51e54">Купить билет</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="concert-contacts" id="contacts">
+    <div class="concert-contacts-inner">
+      <h2>Вопросы о концерте?</h2>
+      <ul class="concert-contacts-list">
+        <li><a href="https://t.me/Ivan_Vidyanath">Иван в Telegram</a> <span>@Ivan_Vidyanath</span></li>
+        <li><a href="https://t.me/Jayaliila">Евгения в Telegram</a> <span>@Jayaliila</span></li>
+        <li>Евгения в MAX <span>+7 901 454-99-45</span></li>
+      </ul>
+    </div>
+  </footer>
+
+  <dialog id="bio-didi" class="artist-bio" aria-labelledby="bio-didi-title">
+    <form method="dialog" class="dialog-close"><button aria-label="Закрыть" autofocus>×</button></form>
+    <h2 id="bio-didi-title">Диди Ананда Лилаприя</h2>
+    <ul>
+      <li>15 лет практики медитации.</li>
+      <li>Проходила обучение в тренинг-центрах на Филиппинах и в Индии.</li>
+      <li>Путешествует, обучает медитации и йоге.</li>
+      <li>Друг и коллега Дады Садананды, официальный представитель проекта «Урокимедитации».</li>
+    </ul>
+  </dialog>
+  <dialog id="bio-dada" class="artist-bio" aria-labelledby="bio-dada-title">
+    <form method="dialog" class="dialog-close"><button aria-label="Закрыть" autofocus>×</button></form>
+    <h2 id="bio-dada-title">Дада Абхидхьянананда</h2>
+    <ul>
+      <li>Учитель медитации и йоги, спикер проекта «Урокимедитации».</li>
+      <li>Практикует медитацию с 2013 года.</li>
+      <li>Опытный лектор. Проводил занятия более чем в 80 городах Сибири, Урала, Кавказа, Средней Азии и Европы.</li>
+      <li>Прошёл тренинги по усиленной практике и философии йоги.</li>
+      <li>Проходил обучение в монастыре на Филиппинах.</li>
+    </ul>
+  </dialog>
+  <dialog id="bio-alexey" class="artist-bio" aria-labelledby="bio-alexey-title">
+    <form method="dialog" class="dialog-close"><button aria-label="Закрыть" autofocus>×</button></form>
+    <h2 id="bio-alexey-title">Алексей Захаров</h2>
+    <ul>
+      <li>Концертирующий саксофонист, лауреат международных конкурсов.</li>
+      <li>Солист и дирижёр Уральского государственного губернаторского духового оркестра.</li>
+      <li>Солист городского Дома музыки.</li>
+      <li>Педагог.</li>
+    </ul>
+  </dialog>
+  <dialog id="bio-gabdulhakova" class="artist-bio" aria-labelledby="bio-gabdulhakova-title">
+    <form method="dialog" class="dialog-close"><button aria-label="Закрыть" autofocus>×</button></form>
+    <h2 id="bio-gabdulhakova-title">Эльвира Габдулхакова</h2>
+    <p>Эльвира поёт с детства. Училась в музыкальной школе по классу скрипки, а первую гитару купила на стипендию в техническом университете. Пела в хоре, около трёх лет занималась индивидуально с педагогом по вокалу и выступала на студенческих мероприятиях.</p>
+    <p>В 2017 году начала духовную практику. Исполняла мантры и духовные песни перед аудиторией до 300 человек, освоила джембе, стала играть на скрипке в мантра-музыке, сочинять и записывать собственные мелодии для мантр.</p>
+    <p>Пишет стихи о внутренней трансформации и духовном опыте. Поёт на родном татарском языке и выступает на концертах духовных конференций.</p>
+  </dialog>
+  <dialog id="bio-olga" class="artist-bio" aria-labelledby="bio-olga-title">
+    <form method="dialog" class="dialog-close"><button aria-label="Закрыть" autofocus>×</button></form>
+    <h2 id="bio-olga-title">Ольга Захарова</h2>
+    <p>Выпускница Уральской государственной консерватории имени М. П. Мусоргского, лауреат всероссийских и международных конкурсов. Преподаёт фортепиано и работает концертмейстером в вокальном классе консерватории.</p>
+    <p>Выступает сольно, играет в дуэте «Этерия» с саксофонистом Алексеем Захаровым, фортепианном дуэте «Диалог» и танго-оркестре «Сенсуаль». Выступает в дуэте с певицей Эльвиной Бархитдиновой.</p>
+    <blockquote>«Музыка — это язык, который не требует перевода. Он понятен в любой точке мира».</blockquote>
+  </dialog>
+  <dialog id="bio-elvina" class="artist-bio" aria-labelledby="bio-elvina-title">
+    <form method="dialog" class="dialog-close"><button aria-label="Закрыть" autofocus>×</button></form>
+    <h2 id="bio-elvina-title">Эльвина Бархитдинова</h2>
+    <p>Концертирующая певица. Исполняет академическую музыку, джаз, этно и рок. Участница 13-го сезона шоу «Голос», лауреат всероссийских и международных конкурсов, солистка танго-оркестра Sensual и приглашённая артистка детской филармонии.</p>
+    <p>Руководит инклюзивной студией вокала «Голоса Грифона». Автор и участница социального проекта «Концерт бригада добра». Преподаёт вокал актёрам и во Всероссийском обществе слепых. Член российской общенациональной секции Международного общества музыкального образования.</p>
+    <p>Консультирующий, телесно-ориентированный и музыкальный психолог, коуч. Эксперт по дыханию и голосу в проекте «Спортсменамама». Создала курс «Звукотерапевт» совместно с институтом Satori, а также курс «Азбука звука» и практику «Голосовая балансировка».</p>
+    <p>Ведёт активные медитации Ошо и медитации «Книга тайн». Выступала как ведущая и музыкант проекта Imeditate на Ошо-фестивале.</p>
+  </dialog>
+</body>
+</html>

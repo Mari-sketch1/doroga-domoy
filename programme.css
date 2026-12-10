@@ -1,0 +1,347 @@
+.lineup,
+.concert-invitation {
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+}
+
+.lineup {
+  --burgundy: #74212b;
+  --bronze: #bc6d40;
+  --reading-font: Manrope, system-ui, sans-serif;
+  overflow: clip;
+  color: #241b1a;
+  background: radial-gradient(ellipse at 49% 43%, #fbf6ee 25%, #f1e5dd 100%);
+}
+
+.lineup::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -26cqw;
+  right: -18cqw;
+  width: 72cqw;
+  height: 35cqw;
+  transform: rotate(19deg);
+  border-bottom: 1px solid #bd794d9e;
+  border-radius: 0 0 58% 60%;
+  pointer-events: none;
+}
+
+.lineup::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  bottom: 0;
+  width: clamp(14rem, 23cqw, 29rem);
+  height: clamp(8rem, 13.4cqw, 16rem);
+  background: radial-gradient(ellipse at 0 0,
+    transparent 69%, #c1855e 69.2%, transparent 69.65%, transparent 80%, #792431 80.2%, #5e1723);
+  pointer-events: none;
+}
+
+.lineup-content {
+  max-width: 112rem;
+  margin-inline: auto;
+  padding: clamp(1.65rem, 1.85cqw, 3.3rem) clamp(1.5rem, 2.86cqw, 5rem) clamp(2.7rem, 3cqw, 4.75rem);
+}
+
+.lineup-intro {
+  margin: 0 1.25cqw clamp(1.35rem, 1.42cqw, 2.2rem);
+}
+
+.lineup-intro h2 {
+  color: var(--burgundy);
+  font-weight: 400;
+  font-size: clamp(3.15rem, 5.23cqw, 6.35rem);
+  letter-spacing: -.035em;
+  line-height: .99;
+}
+
+.lineup-intro p {
+  display: flex;
+  gap: clamp(.8rem, 2.5cqw, 2.75rem);
+  align-items: center;
+  margin-top: .55rem;
+  font: 400 clamp(1rem, 1.53cqw, 1.85rem) / 1.35 var(--reading-font);
+}
+
+.lineup-intro p::before {
+  content: "";
+  flex: 0 0 clamp(1.25rem, 3.45cqw, 3.75rem);
+  height: 2px;
+  background: linear-gradient(90deg, #b25c30, #d99164);
+}
+
+.artist-row {
+  display: grid;
+  grid-template-columns: minmax(0, .96fr) minmax(0, 1.04fr);
+  gap: clamp(1.5rem, 2cqw, 3rem);
+}
+
+.artist-row--elvina {
+  grid-template-columns: minmax(0, 38rem);
+  justify-content: center;
+  margin-top: clamp(2.5rem, 3.5cqw, 4rem);
+}
+
+.artist-card {
+  display: grid;
+  grid-template-columns: minmax(0, var(--portrait-width)) minmax(0, 1fr);
+  gap: clamp(.9rem, 1.85cqw, 2.25rem);
+  align-items: center;
+}
+
+.artist-card--tall { --portrait-width: min(44.5%, 20.17cqw); }
+.artist-card--wide { --portrait-width: 51.7%; }
+
+.artist-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  background-color: #e8dcd3;
+}
+
+.artist-card--tall img {
+  aspect-ratio: 5 / 6;
+  border-radius: 60% 40% 0 0 / 53% 32% 0 0;
+}
+
+.artist-card--tall .artist-photo-dada { object-position: center 19%; }
+
+.artist-card--wide img {
+  aspect-ratio: 1.28;
+  border-radius: 54% 38% 22% 0 / 69% 45% 33% 0;
+}
+
+.artist-card--wide:first-child img { border-top-left-radius: 46% 61%; }
+.artist-card--wide .artist-photo-elvina { aspect-ratio: 1; object-position: 40% center; }
+
+.artist-info { container-type: inline-size; }
+
+.artist-info h3 {
+  margin: 0;
+  color: var(--burgundy);
+  font-size: clamp(1.63rem, min(2.46vw, 10.55cqw), 3.1rem);
+  font-weight: 400;
+  line-height: 1.105;
+  letter-spacing: -.021em;
+  overflow-wrap: anywhere;
+}
+
+.artist-info h3 span { display: block; }
+
+.artist-info h3::after {
+  content: "";
+  display: block;
+  width: clamp(1.75rem, 3.25vw, 3.75rem);
+  height: 2px;
+  margin-top: .48em;
+  background: linear-gradient(90deg, #db9f79, #b05b2f);
+}
+
+.artist-info ul {
+  margin: clamp(.8rem, 1.29vw, 1.5rem) 0 0;
+  padding-left: 1.36em;
+  font: 400 clamp(.94rem, 1.05vw, 1.25rem) / 1.31 var(--reading-font);
+}
+
+.artist-info li { padding-left: .12em; }
+.artist-info li + li { margin-top: .53em; }
+.artist-info li::marker { color: var(--burgundy); }
+
+.lineup-divider {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  margin: clamp(1.05rem, 1.22cqw, 1.8rem) .7cqw;
+  color: var(--burgundy);
+  font-size: clamp(1rem, 1.35cqw, 1.5rem);
+  line-height: 1;
+}
+
+.lineup-divider::before,
+.lineup-divider::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(90deg, #d4a48733, #b85b3a);
+}
+
+.lineup-divider::after { transform: rotate(180deg); }
+
+.concert-invitation {
+  --reading-font: Manrope, system-ui, sans-serif;
+  color: #fbe7d4;
+  background:
+    radial-gradient(ellipse at 89% 45%, #6a2135 0%, transparent 57%),
+    radial-gradient(ellipse at 8% -12%, #52202d 0%, transparent 50%),
+    #2e0f1b;
+}
+
+.invitation-content {
+  max-width: 107rem;
+  min-height: clamp(31rem, 40cqw, 47rem);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .96fr);
+  align-items: center;
+  gap: clamp(2rem, 6cqw, 7.5rem);
+  padding: clamp(4rem, 6.35cqw, 8rem) clamp(1.5rem, 6.15cqw, 7.5rem);
+}
+
+.invitation-label,
+.paper-ticket-label {
+  font: 400 clamp(.76rem, .94cqw, 1.12rem) / 1.35 var(--reading-font);
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+
+.invitation-label {
+  color: #f5bc90;
+  margin-bottom: clamp(1rem, 2.05cqw, 2.3rem);
+}
+
+.invitation-label::after {
+  content: "";
+  display: block;
+  width: 4.3rem;
+  height: 1px;
+  margin-top: .9rem;
+  background: linear-gradient(90deg, #e5a47a, #a16e5733);
+}
+
+.invitation-intro h2 {
+  margin-left: -.035em;
+  font-size: clamp(3rem, 5.15cqw, 6rem);
+  font-weight: 400;
+  letter-spacing: -.026em;
+  line-height: .99;
+}
+
+.invitation-intro h2 em,
+.paper-ticket-name em {
+  display: block;
+  color: #f5ceaa;
+  font-weight: 300;
+}
+
+.invitation-description {
+  max-width: 30rem;
+  margin-top: clamp(1.3rem, 2.5cqw, 2.8rem);
+  font: 400 clamp(1.02rem, 1.32cqw, 1.5rem) / 1.55 var(--reading-font);
+  color: #f2d9ce;
+}
+
+.invitation-booking {
+  width: min(100%, 40rem);
+  justify-self: end;
+}
+
+.paper-ticket-shadow { filter: drop-shadow(0 1.35rem 2.4rem #1e070c80); }
+
+.paper-ticket {
+  position: relative;
+  color: #642432;
+  background:
+    radial-gradient(ellipse at 17% 4%, #fff1df 0%, transparent 72%),
+    linear-gradient(120deg, #f6e7d4, #e6c3a3);
+  border-radius: .48rem;
+}
+
+.paper-ticket::before {
+  content: "";
+  position: absolute;
+  inset: .54rem;
+  pointer-events: none;
+  border: 1px solid #9d5d4d7d;
+  border-radius: .2rem;
+}
+
+.paper-ticket-main {
+  min-width: 0;
+  padding: clamp(1.35rem, 2.6cqw, 3.1rem) clamp(1.25rem, 2.6cqw, 3.1rem);
+}
+
+.paper-ticket-name {
+  margin-top: .3em;
+  font-size: clamp(2.4rem, 3.95cqw, 4.75rem);
+  letter-spacing: -.035em;
+  line-height: .90;
+}
+
+.paper-ticket-name em { color: #80333d; }
+
+.paper-ticket-when {
+  display: flex;
+  align-items: baseline;
+  gap: .46em;
+  margin-top: 1em;
+  color: #5d352a;
+  font-size: clamp(1.05rem, 1.7cqw, 1.95rem);
+  line-height: 1.18;
+}
+
+.paper-ticket-venue {
+  margin-top: .7em;
+  color: #5d352a;
+  font-size: clamp(.875rem, 1.1cqw, 1.25rem);
+  line-height: 1.45;
+}
+
+.ticket-button.invitation-action {
+  min-width: 0;
+  min-height: 3.15rem;
+  margin: clamp(1.2rem, 2cqw, 2.05rem) auto 0;
+  padding: .47em 1.5em .55em;
+  font-size: clamp(1.35rem, 2cqw, 2.3rem);
+}
+
+@media (max-width: 1040px) {
+  .artist-card { gap: .85rem; }
+  .artist-card--tall { --portrait-width: 41%; }
+  .artist-card--wide { --portrait-width: 45%; }
+}
+
+@media (max-width: 950px) {
+  .lineup-content { max-width: 44rem; padding-top: 2.7rem; }
+  .lineup-intro { margin-left: 0; margin-bottom: 2.25rem; }
+  .artist-row { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+  .artist-card { --portrait-width: 43%; gap: clamp(1rem, 3.4cqw, 1.8rem); }
+  .lineup-divider { margin-block: 2rem; }
+  .lineup::before { opacity: .48; }
+  .lineup::after { width: 11rem; height: 6.5rem; }
+
+  .invitation-content {
+    max-width: 44rem;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 2.4rem;
+  }
+
+  .invitation-booking { justify-self: start; }
+  .invitation-intro h2 { font-size: clamp(2.65rem, 8cqw, 4.7rem); }
+  .paper-ticket-name { font-size: clamp(2.45rem, 7.3cqw, 4rem); }
+  .paper-ticket-main { padding: clamp(1.25rem, 5cqw, 2.6rem); }
+}
+
+@media (max-width: 520px) {
+  .lineup-content { padding-top: 3rem; }
+  .lineup-intro p { align-items: baseline; gap: .75rem; }
+  .lineup-intro p::before { align-self: center; }
+  .artist-card { grid-template-columns: minmax(0, 1fr); gap: 1.15rem; }
+  .artist-card img { width: min(76%, 16rem); }
+  .artist-card--wide img { width: min(90%, 18rem); }
+  .artist-info h3 { font-size: clamp(1.72rem, 6.65vw, 2.25rem); }
+  .artist-info h3::after { margin-top: .43em; }
+  .artist-info ul { font-size: 1rem; line-height: 1.43; }
+
+  .invitation-content { padding-block: 3.6rem 4rem; }
+  .invitation-label { letter-spacing: .135em; }
+  .paper-ticket-main { padding: 1.5rem .95rem; }
+  .paper-ticket-name { font-size: clamp(1.95rem, 7.65cqw, 2.8rem); }
+  .paper-ticket-when { flex-wrap: wrap; gap: .24em .35em; }
+  .ticket-button.invitation-action { width: 100%; }
+}

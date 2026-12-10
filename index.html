@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#190e0c">
+  <meta name="description" content="«Дорога домой» — концерт-медитация. Поэзия, живая классика и духовные песни. 19 февраля 2027 года в 19:00, Екатеринбург.">
+  <title>Дорога домой — концерт</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css?v=16">
+  <link rel="stylesheet" href="concert.css">
+  <link rel="stylesheet" href="programme.css?v=20">
+  <script src="script.js?v=13" defer></script>
+  <link rel="stylesheet" href="concert-details.css">
+</head>
+<body>
+  <main>
+    <section class="hero" aria-labelledby="concert-title">
+      <div class="hero-layout">
+        <nav class="hero-nav" aria-label="Информация о концерте">
+          <a href="#about">О концерте</a>
+          <span aria-hidden="true">/</span>
+          <a href="#artists">Артисты</a>
+          <span aria-hidden="true">/</span>
+          <a href="https://w.rupor.events/tickets/a6a5d723a235139db8927900bcf51e54">Билеты</a>
+        </nav>
+        <div class="hero-title">
+          <h1 id="concert-title"><span>Дорога</span> <span>домой</span></h1>
+          <p class="hero-subtitle">Концерт-медитация</p>
+          <p class="hero-tagline">Когда с каждым звуком становишься ближе к себе</p>
+        </div>
+        <picture class="hero-art" aria-hidden="true">
+          <source media="(max-width: 760px), (max-aspect-ratio: 6/5)" srcset="assets/ensemble-stage.webp" width="1440" height="1296">
+          <img src="assets/hero-stage.webp" width="2304" height="1296" fetchpriority="high" alt="">
+        </picture>
+        <div class="hero-details">
+          <span class="light-rule" aria-hidden="true"></span>
+          <p class="hero-date"><time datetime="2027-02-19">19 февраля</time> <span aria-hidden="true">·</span> <time datetime="19:00">19:00</time></p>
+          <p class="hero-venue">Екатеринбург, ул. Добролюбова, 16/2, 2-й&nbsp;этаж</p>
+          <a class="ticket-button" href="https://w.rupor.events/tickets/a6a5d723a235139db8927900bcf51e54">Купить билет</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="concert-about" id="about" aria-labelledby="about-title" tabindex="-1">
+      <div class="about-content">
+        <p class="about-label">О концерте</p>
+        <h2 id="about-title">
+          <span>Как известно,</span>
+          <span>музыка говорит</span>
+          <span>больше, чем слова</span>
+        </h2>
+        <p class="about-description">В этот вечер прозвучат стихи, живая классика в исполнении профессиональных музыкантов и духовные песни. Их исполнят монахи — учителя йоги и медитации.</p>
+      </div>
+    </section>
+
+    <section class="concert-journey" aria-labelledby="journey-title">
+      <div class="journey-content">
+        <div class="journey-intro">
+          <h2 id="journey-title">История <em>одного пути</em></h2>
+          <p>Музыкальная история о человеке, который ищет смысл жизни и своё место в мире. На этом пути он переживает сомнения, одиночество, надежду и любовь, постепенно открывая для себя связь с Богом и находя ответы на главные вопросы.</p>
+        </div>
+        <div class="journey-art" aria-hidden="true"></div>
+        <div class="journey-stages">
+          <canvas class="journey-trail" width="3000" height="184" aria-hidden="true"></canvas>
+          <ol role="list">
+            <li>
+              <h3>Разлука</h3>
+              <p>Ощущение одиночества, потери связи и внутренней разобщённости.</p>
+            </li>
+            <li>
+              <h3>Поиск</h3>
+              <p>Вопросы, сомнения, стремление найти смысл и опору.</p>
+            </li>
+            <li>
+              <h3>Обретение</h3>
+              <p>Постепенное раскрытие внутреннего света и встреча с&nbsp;Богом.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="concert-preview concert-preview--warm" aria-labelledby="concert-preview-title">
+      <div class="concert-preview-inner">
+        <h2 id="concert-preview-title">Фрагмент концерта</h2>
+        <video controls playsinline preload="none" width="1280" height="720" poster="assets/concert-excerpt-poster.webp" aria-label="Фрагмент концерта «Дорога домой»">
+          <source src="assets/concert-excerpt.mp4" type="video/mp4">
+          <a href="assets/concert-excerpt.mp4">Открыть видео</a>
+        </video>
+      </div>
+    </section>
+
+    <section class="lineup" id="artists" aria-labelledby="lineup-title" tabindex="-1">
+      <div class="lineup-content">
+        <header class="lineup-intro">
+          <h2 id="lineup-title">Артисты</h2>
+          <p>Люди, которые создают эту историю</p>
+        </header>
+        <div class="artist-row">
+          <article class="artist-card artist-card--tall" aria-labelledby="didi-title">
+            <img src="assets/didi-ananda.webp" width="830" height="1000" alt="Диди Ананда Лилаприя в оранжевом одеянии" loading="lazy" decoding="async">
+            <div class="artist-info">
+              <h3 id="didi-title"><span>Диди Ананда</span> Лилаприя</h3>
+              <ul>
+                <li>15 лет практики медитации</li>
+                <li>Проходила обучение в тренинг-центрах на Филиппинах и в Индии</li>
+                <li>Путешествует, обучает медитации и йоге</li>
+                <li>Друг и коллега Дады Абхидхьянананды, официальный представитель проекта «Урокимедитации»</li>
+              </ul>
+            </div>
+          </article>
+          <article class="artist-card artist-card--tall" aria-labelledby="dada-title">
+            <img class="artist-photo-dada" src="assets/dada-abhi.webp?v=15" width="900" height="1350" alt="Дада Абхидхьянананда улыбается" loading="lazy" decoding="async">
+            <div class="artist-info">
+              <h3 id="dada-title"><span>Дада</span> Абхидхьянананда</h3>
+              <ul>
+                <li>Учитель медитации и йоги, спикер проекта «Урокимедитации»</li>
+                <li>Опыт практики медитации с 2013 года</li>
+                <li>Проводил занятия более чем в 80 городах Сибири, Урала, Кавказа, Средней Азии и Европы</li>
+                <li>Проходил обучение в монастыре на Филиппинах</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <div class="lineup-divider" aria-hidden="true"><span>✦</span></div>
+        <div class="artist-row">
+          <article class="artist-card artist-card--wide" aria-labelledby="alexey-title">
+            <img src="assets/alexey-zakharov.webp" width="452" height="365" alt="Алексей Захаров с саксофоном" loading="lazy" decoding="async">
+            <div class="artist-info">
+              <h3 id="alexey-title"><span>Алексей</span> Захаров</h3>
+              <ul>
+                <li>Концертирующий саксофонист</li>
+                <li>Лауреат международных конкурсов</li>
+                <li>Солист и дирижёр Уральского государственного губернаторского духового оркестра</li>
+                <li>Солист городского Дома музыки</li>
+                <li>Педагог</li>
+              </ul>
+            </div>
+          </article>
+          <article class="artist-card artist-card--wide" aria-labelledby="elvira-title">
+            <img src="assets/elvira-gabdulhakova.webp?v=18" width="1536" height="1024" alt="Эльвира Габдулхакова играет на скрипке" loading="lazy" decoding="async">
+            <div class="artist-info">
+              <h3 id="elvira-title"><span>Эльвира</span> Габдулхакова</h3>
+              <ul>
+                <li>Музыкант</li>
+                <li>Певица</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <div class="artist-row artist-row--elvina">
+          <article class="artist-card artist-card--wide" aria-labelledby="elvina-title">
+            <img class="artist-photo-elvina" src="assets/elvina-barkhitdinova.webp" width="1280" height="854" alt="Эльвина Бархитдинова поёт на сцене" loading="lazy" decoding="async">
+            <div class="artist-info">
+              <h3 id="elvina-title"><span>Эльвина</span> Бархитдинова</h3>
+              <ul>
+                <li>Академический вокал, джаз, этно и рок</li>
+                <li>Участница 13-го сезона шоу «Голос»</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="concert-invitation" id="tickets" aria-labelledby="invitation-title" tabindex="-1">
+      <div class="invitation-content">
+        <div class="invitation-intro">
+          <p class="invitation-label">Приглашение на концерт</p>
+          <h2 id="invitation-title">То, что ты ищешь, <em>тоже ищет тебя</em></h2>
+          <p class="invitation-description">Приходите услышать, как голос, скрипка и саксофон складываются в одну историю. Этот вечер — возможность выдохнуть, прислушаться к музыке и к себе.</p>
+        </div>
+        <div class="invitation-booking">
+          <div class="paper-ticket-shadow">
+            <div class="paper-ticket">
+              <div class="paper-ticket-main">
+                <p class="paper-ticket-label">Концерт</p>
+                <p class="paper-ticket-name">Дорога <em>домой</em></p>
+                <p class="paper-ticket-when">
+                  <time datetime="2027-02-19">19 февраля</time>
+                  <span aria-hidden="true">·</span>
+                  <time datetime="19:00">19:00</time>
+                </p>
+                <p class="paper-ticket-venue">Екатеринбург, ул. Добролюбова, 16/2, 2-й&nbsp;этаж</p>
+              </div>
+            </div>
+          </div>
+          <section class="ticket-rates" aria-labelledby="ticket-rates-title">
+            <h3 id="ticket-rates-title">Билеты</h3>
+            <div class="ticket-period">
+              <h4>До 10 января</h4>
+              <dl>
+                <div><dt>На одного</dt><dd>1300&nbsp;₽</dd></div>
+                <div><dt>На двоих</dt><dd>2200&nbsp;₽</dd></div>
+                <div><dt>На троих</dt><dd>3300&nbsp;₽</dd></div>
+              </dl>
+            </div>
+            <div class="ticket-period">
+              <h4>С 10 по 31 января</h4>
+              <dl>
+                <div><dt>На одного</dt><dd>1500&nbsp;₽</dd></div>
+                <div><dt>На двоих</dt><dd>2500&nbsp;₽</dd></div>
+                <div><dt>На троих</dt><dd>3750&nbsp;₽</dd></div>
+              </dl>
+            </div>
+            <div class="ticket-period">
+              <h4>С 1 февраля</h4>
+              <dl>
+                <div><dt>На одного</dt><dd>1800&nbsp;₽</dd></div>
+              </dl>
+            </div>
+          </section>
+          <a class="ticket-announcement" href="https://rupor.events/event/2027-02-19-doroga-domoi-koncert-meditaciia">Анонс на Рупоре</a>
+          <a class="ticket-button invitation-action" href="https://w.rupor.events/tickets/a6a5d723a235139db8927900bcf51e54">Купить билет</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="concert-contacts concert-contacts--warm" id="contacts">
+    <div class="concert-contacts-inner">
+      <h2>Вопросы о концерте?</h2>
+      <ul class="concert-contacts-list">
+        <li><a href="https://t.me/Ivan_Vidyanath">Иван в Telegram</a> <span>@Ivan_Vidyanath</span></li>
+        <li><a href="https://t.me/Jayaliila">Евгения в Telegram</a> <span>@Jayaliila</span></li>
+        <li>Евгения в MAX <span>+7 901 454-99-45</span></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
