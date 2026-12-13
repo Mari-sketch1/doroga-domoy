@@ -10,7 +10,7 @@
 }
 
 .concert-preview-inner {
-  max-width: 56rem;
+  max-width: 68rem;
   margin-inline: auto;
 }
 
@@ -26,6 +26,10 @@
   color: color-mix(in srgb, currentColor 68%, transparent);
   font: 400 clamp(.85rem, 1.1vw, 1rem) / 1.5 Manrope, system-ui, sans-serif;
   letter-spacing: .06em;
+}
+
+@media (min-width: 630px) {
+  .concert-preview h2 { white-space: nowrap; }
 }
 
 .concert-preview video {
