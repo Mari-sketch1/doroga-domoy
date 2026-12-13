@@ -15,10 +15,17 @@
 }
 
 .concert-preview h2 {
-  margin-bottom: clamp(1rem, 2.5vw, 2rem);
+  margin-bottom: .45rem;
   font-size: clamp(1.75rem, 3.5vw, 3.35rem);
   line-height: 1.15;
   font-weight: 400;
+}
+
+.concert-preview-note {
+  margin: 0 0 clamp(1rem, 2.5vw, 2rem);
+  color: color-mix(in srgb, currentColor 68%, transparent);
+  font: 400 clamp(.85rem, 1.1vw, 1rem) / 1.5 Manrope, system-ui, sans-serif;
+  letter-spacing: .06em;
 }
 
 .concert-preview video {
